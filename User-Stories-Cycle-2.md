@@ -1,4 +1,4 @@
-2:1 (Client) User can upload a pdf file to the server if they are logged in. **[Marcus]**
+2:1 (Client) User can upload a PDF file to the server using a page with a local file picker if they are logged in. **[Marcus]**
 
 2:2 (Client) User can view the file names of the files that they have uploaded if they are logged in. **[Marcus]**
 
