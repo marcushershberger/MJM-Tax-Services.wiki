@@ -1,5 +1,10 @@
-2:1 (Client) User can upload a pdf file to the server if they are logged in. ***[Marcus]***
-2:2 (Client) User can view the file names of the files that they have uploaded if they are logged in. ***[Marcus]***
-2:3 (Admin) User can view the file names of all the files that have been uploaded by client users if they are logged in. ***[Marcus]***
-2:4 (Admin) User can view a list of all the generated registration links, their associated email, and their validity status. ***[Marcus]***
-2:5 (Admin) User can view a list of all the registered users and how many documents they have uploaded. ***[Marcus]***
+2:1 (Client) User can upload a pdf file to the server if they are logged in. **[Marcus]**
+
+2:2 (Client) User can view the file names of the files that they have uploaded if they are logged in. **[Marcus]**
+
+2:3 (Admin) User can view the file names of all the files that have been uploaded by client users if they are logged in. **[Marcus]**
+
+2:4 (Admin) User can view a list of all the generated registration links, their associated email, and their validity status. **[Marcus]**
+
+2:5 (Admin) User can view a list of all the registered users and how many documents they have uploaded. **[Marcus]**
+
