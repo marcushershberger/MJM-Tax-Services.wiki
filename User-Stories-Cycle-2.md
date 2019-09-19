@@ -11,3 +11,7 @@
 2:6 (Admin) User can edit message from the email being sent to the client. **[Tyler]**
 
 2:7 (Admin) User can generate a registration key for another admin user. **[Marcus]**
+
+2:8 (Client) User can login with username or email on the login page. **[Tyler]**
+
+2:9 (Client) User can reset password on login page. **[Tyler]**
