@@ -8,3 +8,4 @@
 
 2:5 (Admin) User can view a list of all the registered users and how many documents they have uploaded. **[Marcus]**
 
+2:6 (Admin) User can edit message from the email being sent to the client. **[Tyler]**
