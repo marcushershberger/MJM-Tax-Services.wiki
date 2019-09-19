@@ -12,6 +12,6 @@
 
 2:7 (Admin) User can generate a registration key for another admin user. **[Marcus]**
 
-2:8 (Client) User can login with username or email on the login page. **[Tyler]**
+2:8 (Both) User can login with username or email on the login page. **[Tyler]**
 
-2:9 (Client) User can reset password on login page. **[Tyler]**
+2:9 (Both) User can reset password on login page. **[Tyler]**
