@@ -8,7 +8,7 @@
 
 2:5 (Admin) User can view a list of all the registered users and how many documents they have uploaded. **[Marcus]** [Page](10.178.40.49/branch/MJM-Tax-Services/home.php)
 
-2:6 (Admin) User can edit message from the email being sent to the client. **[Tyler]** [Page](10.178.40.49/branch/MJM-Tax-Services/invite.php)
+2:6 (Admin) User can edit content in text-box on the invite.php page. This content can then be sent to the client via email. The content will be generated upon the activation of the generate key button, this allows for the key to appear in the text-box. **[Tyler]** [Page](10.178.40.49/branch/MJM-Tax-Services/invite.php)
 
 2:7 (Admin) User can generate a registration key for either a client user or an admin user by selecting one of the options from a dropdown box and clicking the Generate Key button. **[Marcus]** [Page](10.178.40.49/branch/MJM-Tax-Services/invite.php)
 
