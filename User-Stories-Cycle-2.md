@@ -12,8 +12,4 @@
 
 2:7 (Admin) User can generate a registration key for either a client user or an admin user by selecting one of the options from a dropdown box and clicking the Generate Key button. **[Marcus]** [Page](10.178.40.49/branch/MJM-Tax-Services/invite.php)
 
-2:8 (Both) User can login with username or email on the login page. **[Tyler]** [Page](10.178.40.49/branch/MJM-Tax-Services/login.php)
-
-2:9 (Both) User can reset password on a password reset page that is linked from the login page. **[Tyler]** [Page](10.178.40.49/branch/MJM-Tax-Services/reset.php)
-
-2:10 (Both) When a user creates an account, they will be either a client user or an administrative user. This will be decided by the type of registration key that they used to sign up for an account. The user type can be seen on the home page after the user successfully logs in. The type of account will dictate which functionality is available to the user. Such functionality is noted in previous user stories. **[Marcus]** [Page](10.178.40.49/branch/MJM-Tax-Services/home.php)
+2:8 (Both) When a user creates an account, they will be either a client user or an administrative user. This will be decided by the type of registration key that they used to sign up for an account. The user type can be seen on the home page after the user successfully logs in. The type of account will dictate which functionality is available to the user. Such functionality is noted in previous user stories. **[Marcus]** [Page](10.178.40.49/branch/MJM-Tax-Services/home.php)
