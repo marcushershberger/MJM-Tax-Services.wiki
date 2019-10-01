@@ -4,7 +4,7 @@
 
 2:3 (Admin) User can view the file names of all the files that have been uploaded by client users if they are logged in. **[Marcus]** [Page](http://10.178.40.49/branch/MJM-Tax-Services/home.php)
 
-2:4 (Admin) User can view a list of all the generated registration links, their associated email, and their validity status. **[Marcus]** [Page](http://10.178.40.49/branch/MJM-Tax-Services/home.php)
+2:4 (Admin) User can view a list of all the generated registration links, each link's type, and each link's validity status. **[Marcus]** [Page](http://10.178.40.49/branch/MJM-Tax-Services/home.php)
 
 2:5 (Admin) User can view a list of all the registered users and how many documents they have uploaded. **[Marcus]** [Page](http://10.178.40.49/branch/MJM-Tax-Services/home.php)
 
