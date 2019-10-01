@@ -1,3 +1,6 @@
+Admin Login: (testadmin | Testadmin1*)
+Client Login: (testclient | Testclient1*)
+
 2:1 (Client) User can upload a PDF file to the server using a page with a local file picker if they are logged in. **[Marcus]** [Page](http://10.178.40.49/branch/MJM-Tax-Services/home.php)
 
 2:2 (Client) User can view the file names of the files that they have uploaded if they are logged in. **[Marcus]** [Page](http://10.178.40.49/branch/MJM-Tax-Services/home.php)
