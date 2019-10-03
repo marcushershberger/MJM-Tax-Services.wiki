@@ -2,8 +2,8 @@
 
 3:2 (Both) User can reset password on a password reset page that is linked from the login page. **[Tyler]**
 
-3:3 (Both) If the user is logged in, the user can logout by clicking the logout button on the top of the page. **[Marcus]**
+3:3 (Both) If the user is logged in, the user can log out by clicking the logout button on the top of the page. **[Marcus]**
 
 3:4 (Admin) If the user is logged in, the user can download any file that has been uploaded by any user by clicking on the file name in the files table. **[Marcus]**
 
-3:5 (User) If the user is logged in, the user can download any of the files that the user has uploaded by clicking on the file name in the files table.. **[Marcus]**
+3:5 (User) If the user is logged in, the user can download any of the files that the user has uploaded by clicking on the file name in the files table. **[Marcus]**
