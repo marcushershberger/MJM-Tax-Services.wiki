@@ -6,4 +6,4 @@
 
 3:4 (Admin) If the user is logged in, the user can download any file that has been uploaded by any user by clicking on the file name in the files table. **[Marcus]**
 
-3:5 (User) If the user is logged in, the user can download any of the files that the user has uploaded by clicking on the file name in the files table. **[Marcus]**
+3:5 (Client) If the user is logged in, the user can download any of the files that the user has uploaded by clicking on the file name in the files table. **[Marcus]**
