@@ -1,4 +1,4 @@
-3:1 (Both) User can login with username or email address on the login page. **[Tyler]**
+3:1 (Both) User can login with username or email address on the login page. **[Tyler]** [Link](http://http://10.178.40.49/branch/MJM-Tax-Services/login.php)
 
 3:2 (Both) User can reset password on a password reset page that is linked from the login page. **[Tyler]**
 
