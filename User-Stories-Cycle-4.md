@@ -7,3 +7,7 @@ US 4:3 User (both) cannot directly access any files in the 'db', 'inc', or 'docs
 US 4:4 User (client) cannot access any files that should only be available to administrative users (Issue #18). **[Marcus]**
 
 US 4:5 User (both) can see what constitutes a valid username on the signup page (Issue #16). **[Marcus]**
+
+US 4:6 Usernames and emails are compared to those in the database to filter existing usernames or emails. **[Tyler]**
+
+US 4:7 Users (both) have a limited number of attempts to login on login page. **[Tyler]** 
