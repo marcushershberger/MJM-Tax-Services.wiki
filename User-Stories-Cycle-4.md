@@ -11,3 +11,5 @@ US 4:5 User (both) can see what constitutes a valid username on the signup page 
 US 4:6 Usernames and emails are compared to those in the database to filter existing usernames or emails. **[Tyler]**
 
 US 4:7 Users (both) have a limited number of attempts to login on login page. **[Tyler]** 
+
+US 4:8 Users (both) must answer 2 security questions before they can reset their password. **[Marcus]**
