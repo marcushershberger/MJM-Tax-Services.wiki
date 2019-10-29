@@ -19,3 +19,10 @@ US 4:9 User (both) will be redirected from the login page and the signup page to
 US 4:10 When a user (client) is logged in and is uploading a file using the file selector on the home page, the submission form will only allow PDF files and JPG files to be uploaded to the server. **[Marcus]**
 
 US 4:11 When a user has uploaded a valid file, the original filename of the file is the one that will be used when the file is uploaded to the server. **[Marcus]**
+
+US 4:12 When logged in (admin), the user can view uploaded files by user. Each user will have their own folder, and that user's folder will contain each of the files they have uploaded. The admin user can still download and view each file. **[Marcus]**
+
+US 4:13 The user (admin) can see a log of recent activity for all users (on home page) and for individual users (on a user's folder page). The log will include logins, logouts, and file uploads.
+**[Marcus]**
+
+US 4:14 The user (admin) will receive an email notification when another user (client) uploads a file. **[Marcus]**
