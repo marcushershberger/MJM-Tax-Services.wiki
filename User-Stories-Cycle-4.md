@@ -15,3 +15,7 @@ US 4:7 User (both) have a limited number of attempts to login on login page. **[
 US 4:8 User (both) must answer 2 security questions before they can reset their password. **[Marcus]**
 
 US 4:9 User (both) will be redirected from the login page and the signup page to the home page if they are logged in.
+
+US 4:10 When a user (client) is logged in and is uploading a file using the file selector on the home page, the submission form will only allow PDF files and JPG files to be uploaded to the server. **[Marcus]**
+
+US 4:11 When a user has uploaded a valid file, the original filename of the file is the one that will be used when the file is uploaded to the server. **[Marcus]**
