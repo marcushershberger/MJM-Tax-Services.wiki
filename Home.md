@@ -13,8 +13,7 @@ The following are the supported installations for this project. Older versions m
 * Apache2 2.4.29
 
 ### Use
-Users can only register if they use a valid registration link, which can be generated on the invite.html page.
-As of 18 April 2019, registered users may log in to the system, but there is no functionality. Additionally, anyone has access to the page that generates registration links, but this will not be the case in the future.
+As of October 30, 2019 functionality includes invitation and registration of specified client. Client can upload and view the tax document they have uploaded. As per requirement, only .jpeg and .pdf files are acceptable for upload. Client can also reset password on login page. Email will be sent with a reset key that can only used once and is only available for that specific user. Admin can view every client registered, all files uploaded, all registration keys (used or valid), and will eventually be able to track activity. Admin can send an invitation to a user and be able to edit the body of the email. Email will contain link to click for registration. 
 
 
 ### GNU GENERAL PUBLIC LICENSE
