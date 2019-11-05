@@ -4,7 +4,7 @@ US 4:2 If the user (both) attempts to access the login page or the signup page w
 
 US 4:3 User (both) cannot directly access any files in the 'db', 'inc', or 'docs' directories (Issue #19). **[Marcus]**
 
-US 4:4 User (client) cannot access any files that should only be available to administrative users (Issue #18). **[Marcus]**
+US 4:4 User (client) cannot access any files that should only be available to administrative users (which includes the invite page) (Issue #18). **[Marcus]**
 
 US 4:5 User (both) can see what constitutes a valid username on the signup page (Issue #16). **[Tyler]**
 
