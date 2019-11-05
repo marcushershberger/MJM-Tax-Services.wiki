@@ -1,6 +1,6 @@
 US 4:1 User (both) can input a valid phone number with or without dashes in the phone number input box when they are signing up (Issue #27). **[Tyler]**
 
-US 4:2 If the user (both) clicks the back button after clicking the submit button to sign up, the show password checkbox will be unchecked, and the passwords will not be visible in plaintext (Issue #22). **[Marcus]**
+US 4:2 If the user (both) attempts to access the login page or the signup page while logged in, they will be redirected to the home page. **[Marcus]**
 
 US 4:3 User (both) cannot directly access any files in the 'db', 'inc', or 'docs' directories (Issue #19). **[Marcus]**
 
