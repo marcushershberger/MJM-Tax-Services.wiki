@@ -1,4 +1,4 @@
-US 4:1 User (both) can input a valid phone number with or without dashes in the phone number input box when they are signing up (Issue #27). **[Tyler]** [Link](10.178.40.49/branch/MJM-Tax-Services/signup.php)
+US 4:1 User (both) can input a valid phone number with or without dashes in the phone number input box when they are signing up (Issue #27). **[Tyler]** [Link](http://10.178.40.49/branch/MJM-Tax-Services/signup.php)
 
 US 4:2 If the user (both) attempts to access the login page or the signup page while logged in, they will be redirected to the home page. **[Marcus]** [Link](10.178.40.49/branch/MJM-Tax-Services/signup.php)
 
