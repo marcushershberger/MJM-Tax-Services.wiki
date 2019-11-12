@@ -8,7 +8,7 @@ US 4:4 User (client) cannot access any files that should only be available to ad
 
 US 4:5 User (both) can see what constitutes a valid username on the signup page (Issue #16). **[Tyler]** [Link](http://10.178.40.49/branch/MJM-Tax-Services/signup.php)
 
-US 4:6 Usernames and emails are compared to those in the database to filter existing usernames or emails. **[Tyler]**
+US 4:6 Usernames and emails are compared to those in the database to filter existing usernames or emails. **[Tyler]** [Link](http://10.178.40.49/branch/MJM-Tax-Services/signup.php?key= Eod6vjpw)
 
 US 4:7 User (both) have a limited number of attempts to login on login page. **[Tyler]** [Link](http://10.178.40.49/branch/MJM-Tax-Services/login.php)
 
