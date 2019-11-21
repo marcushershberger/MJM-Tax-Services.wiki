@@ -1,6 +1,6 @@
-5:1 User (admin) can click a back button when viewing a client's files. This back button will return the user to the folder view that displays all the client users. **[Marcus]**
+5:1 User (admin) can click a back button when viewing a client's files and year folders. This back button will return the user to the previous view. **[Marcus]**
 
-5:2 User (both) can see site styling that are applied to HTML elements. **[Marcus]**
+5:2 User (both) can see site consistent styling that are applied to HTML elements. **[Marcus]**
 * Buttons
 * Input
 * Headers
