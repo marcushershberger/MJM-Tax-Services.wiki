@@ -14,3 +14,7 @@
 5:5 User (client) can upload a file that has the same name as another user's file. **[Marcus]**
 
 5:6 User (admin), when viewing a client user's folder, will have a folder view of years. Each year's folder will contain documents uploaded in that calendar year. **[Marcus]**
+
+5:7 User (admin), will see upon client upload of a file, a notification from their email stating the client's name and client's file name in the email. **[Tyler]**
+
+5:8 The email being used when a file is uploaded will be of the admin or admins. **[Tyler]**
