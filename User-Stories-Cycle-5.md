@@ -2,7 +2,7 @@
 
 5:2 User (both) can see site styling that are applied to HTML elements. **[Marcus]**
 * Buttons
-* Text Input
+* Input
 * Headers
 * Tables
 * Page layout
