@@ -17,4 +17,4 @@
 
 5:7 User (admin), will see upon client upload of a file, a notification from their email stating the client's name and client's file name in the email. **[Tyler]**
 
-5:8 The email being used when a file is uploaded will be of the admin or admins. **[Tyler]**
+5:8 The email being used when a file is uploaded will be of the admin. **[Tyler]**
