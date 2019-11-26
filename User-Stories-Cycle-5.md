@@ -9,7 +9,7 @@
 
 5:3 User (client) can upload JPG files to the server using the upload file section on the home page. **[Marcus]**
 
-5:4 User (both) must answer 2 security questions to reset their password on the password reset page. **[Tyler]**
+5:4 User (both) must answer 2 security questions to reset their password on the password reset page. **[Tyler]** (http://10.178.40.49/main/login.php)
 
 5:5 User (client) can upload a file that has the same name as another user's file. **[Marcus]**
 
